@@ -22,7 +22,6 @@ USER_DB = {
 
 while True:
     conn, address = server_socket.accept()
-    # print("Connection received from client:", address)
 
 # flags are organized into states in order to give me signifying states 
     state = {
